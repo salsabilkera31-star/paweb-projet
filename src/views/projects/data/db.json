@@ -1,0 +1,28 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Projet Vue.js",
+      "description": "Application web moderne",
+      "technologies": ["Vue 3", "Vite", "JavaScript"],
+      "status": "completed",
+      "image": "/images/project1.jpg"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Vue.js Fundamentals",
+      "description": "Apprenez les bases de Vue.js",
+      "duration": "5h",
+      "level": "beginner"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com"
+    }
+  ]
+}
